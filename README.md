@@ -31,11 +31,10 @@
 ### 화면 미리보기
 
 <p align="center">
-  <img src="screenshots/01-main.jpg" width="19%" alt="기본 편집 화면" />
-  <img src="screenshots/02-square.jpg" width="19%" alt="정방형 사진 매트" />
-  <img src="screenshots/03-mat-detail.jpg" width="19%" alt="가로 사진과 매트 단면" />
-  <img src="screenshots/04-advanced.jpg" width="19%" alt="고급 조절 시트" />
-  <img src="screenshots/05-viewer.jpg" width="19%" alt="크게 보기 화이트 큐브" />
+  <img src="screenshots/01-main.jpg" width="23.5%" alt="기본 편집 화면" />
+  <img src="screenshots/02-mat-detail.jpg" width="23.5%" alt="가로 사진과 매트 단면" />
+  <img src="screenshots/03-advanced.jpg" width="23.5%" alt="고급 조절 시트" />
+  <img src="screenshots/04-save-sheet.jpg" width="23.5%" alt="저장 화질과 색공간 선택" />
 </p>
 
 <br />
