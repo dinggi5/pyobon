@@ -14,6 +14,17 @@
 
 <br />
 
+### 화면 미리보기
+
+<p align="center">
+  <img src="screenshots/01-main.jpg" width="23.5%" alt="기본 편집 화면" />
+  <img src="screenshots/02-mat-detail.jpg" width="23.5%" alt="가로 사진과 매트 단면" />
+  <img src="screenshots/03-advanced.jpg" width="23.5%" alt="고급 조절 시트" />
+  <img src="screenshots/04-save-sheet.jpg" width="23.5%" alt="저장 화질과 색공간 선택" />
+</p>
+
+<br />
+
 ### 한눈에 보기
 
 **표본**은 사진작가가 SNS에 올릴 사진 한 장에 **여백 · 매트 · 테두리**를 3탭 안에 입히고 저장하는 오프라인 액자 앱입니다. 들어온 사진은 **원래 비율 그대로 통째로** 나가며, 고른 캔버스 비율과의 차이는 여백이 채웁니다. 계정·광고·인터넷 연결이 전혀 없고, 모든 디코드와 합성은 기기 안에서 끝납니다.
@@ -25,17 +36,6 @@
 | **핵심 원칙** | **크롭 0** · 출력물 항상 사진 1장 · 3탭 완료 · 마지막 세팅 자동 기억 |
 | **렌더 · 색 관리** | 단일 `SkPicture` 경로 · 네이티브 다운샘플(48MP 대응) · 정수 픽셀 스냅 · Display P3 → sRGB 변환 |
 | **개인정보** | 네트워크 통신 0 · 수집 데이터 없음 · 시스템 피커 무권한 선택 · 저장 시 추가 전용 권한만 요청 |
-
-<br />
-
-### 화면 미리보기
-
-<p align="center">
-  <img src="screenshots/01-main.jpg" width="23.5%" alt="기본 편집 화면" />
-  <img src="screenshots/02-mat-detail.jpg" width="23.5%" alt="가로 사진과 매트 단면" />
-  <img src="screenshots/03-advanced.jpg" width="23.5%" alt="고급 조절 시트" />
-  <img src="screenshots/04-save-sheet.jpg" width="23.5%" alt="저장 화질과 색공간 선택" />
-</p>
 
 <br />
 
